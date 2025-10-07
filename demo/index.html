@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Goodwill Nursing and Physiotherapy Care</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#4A90E2", // Soft Slate Blue
+                        "background-light": "#FFFFFF", // Crisp White
+                        "background-dark": "#1A1A1A", // Darker Charcoal for dark mode
+                        "text-light": "#333333", // Charcoal
+                        "text-dark": "#F3F4F6",
+                        "residential-accent": "#4A90E2", // Soft Slate Blue
+                        "home-health-accent": "#5E8D6C", // Calm Sage Green
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="layout-container flex h-full grow flex-col">
+            <header class="sticky top-0 z-50 bg-background-light dark:bg-background-dark/80 backdrop-blur-sm">
+                <div class="px-4 lg:px-10">
+                    <div
+                        class="flex items-center justify-between whitespace-nowrap border-b border-solid border-primary/20 px-4 lg:px-10 py-3 max-w-[1200px] mx-auto">
+                        <div class="flex items-center gap-4 text-primary">
+                            <div class="size-6">
+                                <span
+                                    class="material-symbols-outlined text-3xl text-home-health-accent">local_hospital</span>
+                            </div>
+                            <h2
+                                class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em]">
+                                Goodwill Nursing and Physiotherapy Care</h2>
+                        </div>
+                        <div class="hidden md:flex flex-1 justify-end gap-8">
+                            <div class="flex items-center gap-9">
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">About Us</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Services</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Gallery</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Testimonials</a>
+                                <a class="text-text-light dark:text-text-dark text-sm font-medium leading-normal hover:text-primary dark:hover:text-primary"
+                                    href="#">Contact</a>
+                            </div>
+                            <button
+                                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+                                <span class="truncate">Book a Consultation</span>
+                            </button>
+                        </div>
+                        <div class="md:hidden">
+                            <button class="text-text-light dark:text-text-dark">
+                                <span class="material-symbols-outlined text-3xl">menu</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <main class="flex-1">
+                <div class="px-4 lg:px-10 py-5">
+                    <div class="layout-content-container flex flex-col max-w-[1200px] mx-auto flex-1">
+                        <div class="@container">
+                            <div class="@[480px]:p-4">
+                                <div class="flex min-h-[520px] flex-col gap-6 bg-cover bg-center bg-no-repeat @[480px]:gap-8 @[480px]:rounded-xl items-center justify-center p-4 text-center"
+                                    data-alt="Authentic photo of a caregiver smiling with a senior resident at Goodwill Care facility"
+                                    style='background-image: linear-gradient(rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.5) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDODvNvQaLqCDfbVO7L9m3Nh6yYq_j9w89K9zXuTvoV5SQQLw59VBtSyIRbvz9HtMxA3xC99orSG2StZTzxk6PBUe12x4hntqrLaj5NVIBBFGvFSOyRO2jHKYokOTcRqifLTwcwZBLHu5MUGC-rKBAPjov6tdfEPMJdEUmhHFrey9qDqiE57qty8rVwFfqt6D83OTSYD-fVGeQOdPv0AZkNB0BFrHj1TsGRnlycEtt0HzjMO5-FSFpXo-bi01-JznDq0l6PYUjwOxU");'>
+                                    <div class="flex flex-col gap-4 max-w-4xl">
+                                        <h1
+                                            class="text-white text-4xl font-black leading-tight tracking-[-0.033em] @[480px]:text-6xl @[480px]:font-black @[480px]:leading-tight @[480px]:tracking-[-0.033em]">
+                                            Compassionate Rehabilitation &amp; Nursing Care</h1>
+                                        <h2
+                                            class="text-white/90 text-lg font-normal leading-normal @[480px]:text-xl @[480px]:font-normal @[480px]:leading-normal">
+                                            Your trusted partner for residential and at-home elder care in Coimbatore.
+                                        </h2>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 -mt-20 z-10 relative p-4">
+                            <div
+                                class="bg-background-light dark:bg-background-dark shadow-xl rounded-xl p-8 flex flex-col items-center text-center border-t-4 border-residential-accent hover:scale-105 transition-transform duration-300">
+                                <span
+                                    class="material-symbols-outlined text-5xl text-residential-accent mb-4">family_restroom</span>
+                                <h3 class="text-2xl font-bold text-text-light dark:text-text-dark">Explore Residential
+                                    Care</h3>
+                                <p class="text-text-light/80 dark:text-text-dark/80 mb-6">Old Age Home &amp; Assisted
+                                    Living</p>
+                                <button
+                                    class="flex items-center justify-center w-full rounded-lg h-12 px-5 bg-residential-accent text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-residential-accent/90 transition-colors">
+                                    <span class="truncate">Learn More</span>
+                                </button>
+                            </div>
+                            <div
+                                class="bg-background-light dark:bg-background-dark shadow-xl rounded-xl p-8 flex flex-col items-center text-center border-t-4 border-home-health-accent hover:scale-105 transition-transform duration-300">
+                                <span
+                                    class="material-symbols-outlined text-5xl text-home-health-accent mb-4">home_health</span>
+                                <h3 class="text-2xl font-bold text-text-light dark:text-text-dark">Find Home Health Care
+                                </h3>
+                                <p class="text-text-light/80 dark:text-text-dark/80 mb-6">Nursing &amp; Physiotherapy at
+                                    Home</p>
+                                <button
+                                    class="flex items-center justify-center w-full rounded-lg h-12 px-5 bg-home-health-accent text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-home-health-accent/90 transition-colors">
+                                    <span class="truncate">Learn More</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 p-4 mt-16">
+                            <div class="flex flex-col gap-6">
+                                <div class="flex items-start gap-4">
+                                    <span
+                                        class="material-symbols-outlined text-4xl text-home-health-accent mt-1">visibility</span>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-text-light dark:text-text-dark">Our Vision
+                                        </h3>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">To be the most trusted and
+                                            respected provider of elder care and rehabilitation services in the region,
+                                            recognized for our compassionate approach and clinical excellence.</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <span
+                                        class="material-symbols-outlined text-4xl text-primary mt-1">track_changes</span>
+                                    <div>
+                                        <h3 class="text-2xl font-bold text-text-light dark:text-text-dark">Our Mission
+                                        </h3>
+                                        <p class="text-text-light/80 dark:text-text-dark/80">To enhance the quality of
+                                            life for our clients by providing personalized, high-quality nursing and
+                                            physiotherapy care, fostering independence, dignity, and well-being.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-primary/5 dark:bg-primary/10 rounded-xl p-8">
+                                <h3 class="text-2xl font-bold text-text-light dark:text-text-dark mb-4">About Us</h3>
+                                <p class="text-text-light/80 dark:text-text-dark/80 mb-4">Goodwill Nursing and
+                                    Physiotherapy Care has been a pillar of the Coimbatore community for over 15 years.
+                                    We offer a seamless continuum of care, from our state-of-the-art residential
+                                    facility to comprehensive in-home health services, ensuring our clients receive the
+                                    right support at the right time.</p>
+                                <a class="text-primary font-bold hover:underline" href="#">Read More About Our
+                                    Journey</a>
+                            </div>
+                        </div>
+                        <div class="py-16 px-4">
+                            <h2
+                                class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] text-center mb-12">
+                                Why Choose Us?</h2>
+                            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                                <div
+                                    class="flex flex-col items-center text-center gap-4 p-6 rounded-xl border border-primary/20 bg-background-light dark:bg-background-dark shadow-md">
+                                    <div
+                                        class="flex items-center justify-center size-16 rounded-full bg-primary/10 mb-4">
+                                        <span
+                                            class="material-symbols-outlined text-4xl text-primary">health_and_safety</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-text-light dark:text-text-dark">Experienced Team
+                                    </h4>
+                                    <p class="text-text-light/80 dark:text-text-dark/80 text-sm">Our certified nurses
+                                        and physiotherapists have extensive experience in geriatric and rehabilitative
+                                        care.</p>
+                                </div>
+                                <div
+                                    class="flex flex-col items-center text-center gap-4 p-6 rounded-xl border border-primary/20 bg-background-light dark:bg-background-dark shadow-md">
+                                    <div
+                                        class="flex items-center justify-center size-16 rounded-full bg-home-health-accent/10 mb-4">
+                                        <span
+                                            class="material-symbols-outlined text-4xl text-home-health-accent">person_pin_circle</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-text-light dark:text-text-dark">Personalized Care
+                                        Plans</h4>
+                                    <p class="text-text-light/80 dark:text-text-dark/80 text-sm">We tailor our services
+                                        to the unique needs and preferences of each individual client.</p>
+                                </div>
+                                <div
+                                    class="flex flex-col items-center text-center gap-4 p-6 rounded-xl border border-primary/20 bg-background-light dark:bg-background-dark shadow-md">
+                                    <div
+                                        class="flex items-center justify-center size-16 rounded-full bg-primary/10 mb-4">
+                                        <span
+                                            class="material-symbols-outlined text-4xl text-primary">real_estate_agent</span>
+                                    </div>
+                                    <h4 class="text-xl font-bold text-text-light dark:text-text-dark">Holistic Approach
+                                    </h4>
+                                    <p class="text-text-light/80 dark:text-text-dark/80 text-sm">We focus on the
+                                        physical, mental, and emotional well-being of our clients for a comprehensive
+                                        recovery.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <h2
+                            class="text-text-light dark:text-text-dark text-3xl font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-12 text-center">
+                            Our Core Services</h2>
+                        <div class="grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-8 p-4">
+                            <div
+                                class="hover:scale-105 transition-transform duration-300 flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Caregiver assisting a senior with dementia-related activities in a supportive environment."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGr2Y0QnsdlywGgDi2Wxp74VVsLLuPGVu7BQLnsa6wRtCr25R77GPbizPMf62C0KATbajQVtqzy35zSAe34TnXle17-jJrPjjg3QHND0NsSffypi_TUFTpVEr6ukD4U7qPo70_7hQVq3_WMXdOQZos3ulZOxWrZoTk9BDrW3zuKqv4tphGdDvzFOcC4vB9lB3iRxfdGREYiczZw0faM5HAmeSHvE_eX3LAkG42aglJxxvjO8bLBf7aIEISoIeo57JaAOBQgg4XfBo");'>
+                                </div>
+                                <div class="">
+                                    <p class="text-residential-accent font-semibold text-sm">Residential Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">
+                                        Dementia Care</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        Specialized, compassionate care and a safe environment for patients with
+                                        dementia.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Physiotherapist helping a patient with neuro-rehabilitation exercises at home."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCZ81NxAQDx2iNvl8rPf1H0eSj8Cgz8GFMBoTeA-VNdAQrSsqn7BC0MOXlZMHd7GJBtwdDXXtQZAPmYaqUd7JLXqIrzgexcNZPUJbZRhKCbzGhkmDyQYY7-NuqzE0o3tf4zqcvRWCHeeGjXl3AFRu_aSHo7G-Am_aPzuRAle_SlQXaUtJqcRraHrnOQupoqUY_54tsP_H9RpIYVyW04HsQV-YFarg828zQdxkifh87lRjgeCbLQtcEaPpPe94UFleJIod5emszgdFA");'>
+                                </div>
+                                <div>
+                                    <p class="text-home-health-accent font-semibold text-sm">Home Health Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">
+                                        Neuro Physiotherapy</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        Targeted rehabilitation programs for neurological conditions, delivered in the
+                                        comfort of your home.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Nurse checking on a patient at home, providing 24/7 medical support."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAH2r0xt1kBNL2O6wBzbDuj0fxsFjDsqU69Um05dwhuK4EWJFKy8SJ5bX-6CITKy_zYWn6M6OUPFTNqAcZuLCHr_I82bynTkA2ro4vdLKFY0jyHyxCEqKTnzMwSv05BagVSYX5kKcS6jmfFvLXXRkMUURZ2dBeouRaGmFmludobxjjdj1qJIvSyeNWxPA3pHH6stuOgit-uGyTQgkL30XEKhvVJitR0VJW8FHQtzz99MzkCFuT2ywDwyJsjGmENsC1IyHmpqX4SKVA");'>
+                                </div>
+                                <div>
+                                    <p class="text-home-health-accent font-semibold text-sm">Home Health Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">24/7
+                                        Home Nursing</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        Continuous, round-the-clock professional nursing care for those with critical
+                                        health needs.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Senior resident recovering comfortably after a surgery with professional care."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD2TDa1k-Z3U-nLEZQSGHj0ps4DJQ94WwfNJ3vNUUiMhTmVvrG584A4ErYiEOVcKCZontKtWdpNE2M8BFz-WUEbHXTQlhsXUWV8QaFHmG-vG-8LEtp2C0WSTF5KJdYpTq4GhLUiEwSHRKUFBehwDx-X2kYlMtSoe7yeVod60oJL6i6aOV4QTNXdXyUnOVOAvncVSHeTYFzEa70xzovAwnMyOZZw3Rpy_9U1xhgK_1HUeiQDAhMkHEqQxHHXBrUtcq3PihPk7SwM5DQ");'>
+                                </div>
+                                <div>
+                                    <p class="text-residential-accent font-semibold text-sm">Residential Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">
+                                        Post-Surgical Care</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        Dedicated support and medical supervision to ensure a smooth and safe recovery
+                                        after surgery.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Bright and comfortable living area for seniors in the assisted living facility."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAWeSzoP2gsJk3pMUlDf4nW0zSsG4ORHgKOAH-so-L0rY_hc9rGFTgrVJ_2dVBH0eZ38r6wW1dPZks4LinlnNiUYLFfi1gLRBcqjZNbO74j93se1f_FM7BGZlc7-lPfNUdlAWu4eVSo6-xH6Q9qZ1KHZn4kowwG_C-zV5po09aXiJ1GMTfDGZRMFzsp2GQU6XHd121pgyuTI3vvn8ivI14W38iHEAruR8XHLSf-tOplyhPgcXyIMUlDUAUXxwtMbitX3ALLSn75vqU");'>
+                                </div>
+                                <div>
+                                    <p class="text-residential-accent font-semibold text-sm">Residential Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">
+                                        Assisted Living</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        A vibrant community offering comfortable, safe living with personalized
+                                        assistance for seniors.</p>
+                                </div>
+                            </div>
+                            <div
+                                class="flex flex-col gap-4 rounded-xl border border-primary/20 p-6 bg-background-light dark:bg-background-dark shadow-md">
+                                <div class="w-full h-48 bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                                    data-alt="Caregiver providing post-operative support and wound care at a patient's home."
+                                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgzrQdt03-lqWFke_WuxBxEtRPUDmROzENcDpLxmoQBIUCXlcppDywe_v_t-hF28JrVlGWU8unkaQEpMQG4O6qa5VOmuMJZ3CgeRZvzvYkjXyKxr4rWV_1sIpD3ziT1JWdqNgCXaZ2ecr54b5BVREJZlk924FFFJaJ-RpgLfHrvO6CwpWZjsArmoqtvghB41Bfk3W8Xg6VISFlQYfC-x8HSvHKdJoUADZJs-2Qj8-20mVVncTwBthRnXjGK-Wi-Qh9tgOxuyXszR4");'>
+                                </div>
+                                <div>
+                                    <p class="text-home-health-accent font-semibold text-sm">Home Health Care</p>
+                                    <p class="text-text-light dark:text-text-dark text-xl font-bold leading-normal">
+                                        Post-Operative Care</p>
+                                    <p
+                                        class="text-text-light/80 dark:text-text-dark/80 text-sm font-normal leading-normal">
+                                        Comprehensive in-home care and support to facilitate a quick and comfortable
+                                        recovery after your operation.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <footer class="bg-primary/10 dark:bg-primary/20 text-text-light dark:text-text-dark mt-16">
+                <div class="max-w-[1200px] mx-auto px-4 lg:px-10 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+                    <div class="col-span-1 md:col-span-2">
+                        <h3 class="text-xl font-bold text-primary mb-2">Goodwill Nursing and Physiotherapy Care</h3>
+                        <p class="text-sm">Your trusted partner in compassionate elder care and specialized
+                            rehabilitation in Coimbatore, Tamil Nadu.</p>
+                        <div class="flex gap-4 mt-4">
+                            <a class="text-primary hover:text-primary/80" href="#"><svg aria-hidden="true"
+                                    class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path clip-rule="evenodd"
+                                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                        fill-rule="evenodd"></path>
+                                </svg></a>
+                            <a class="text-primary hover:text-primary/80" href="#"><svg aria-hidden="true"
+                                    class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+                                    </path>
+                                </svg></a>
+                            <a class="text-primary hover:text-primary/80" href="#"><svg aria-hidden="true"
+                                    class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                    <path clip-rule="evenodd"
+                                        d="M12 2C6.477 2 2 6.477 2 12.011c0 4.434 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.942.359.308.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12.011C22 6.477 17.523 2 12 2z"
+                                        fill-rule="evenodd"></path>
+                                </svg></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2 text-home-health-accent">Quick Links</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li><a class="hover:text-primary" href="#">About Us</a></li>
+                            <li><a class="hover:text-primary" href="#">Services</a></li>
+                            <li><a class="hover:text-primary" href="#">Gallery</a></li>
+                            <li><a class="hover:text-primary" href="#">Testimonials</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 class="font-bold mb-2 text-home-health-accent">Contact Us</h4>
+                        <ul class="space-y-2 text-sm">
+                            <li class="flex items-start gap-2"><span
+                                    class="material-symbols-outlined text-base mt-1">location_on</span><span>123
+                                    Goodwill St, R.S. Puram, Coimbatore, Tamil Nadu 641002</span></li>
+                            <li class="flex items-center gap-2"><span
+                                    class="material-symbols-outlined text-base">phone</span><span>+91 987 654
+                                    3210</span></li>
+                            <li class="flex items-center gap-2"><span
+                                    class="material-symbols-outlined text-base">email</span><span>contact@goodwillcare.in</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="border-t border-primary/20 mt-8 py-4">
+                    <p class="text-center text-xs text-text-light/70 dark:text-text-dark/70">© 2023 Goodwill Nursing and
+                        Physiotherapy Care. All Rights Reserved.</p>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+</body>
+
+</html>
