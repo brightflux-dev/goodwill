@@ -1,0 +1,9 @@
+{
+    "compilerOptions": {
+      "baseUrl": "src",
+      "paths": {
+        "@/*": ["*"] // Maps @/some/path to src/some/path
+      }
+    },
+    "include": ["src"]
+  }
